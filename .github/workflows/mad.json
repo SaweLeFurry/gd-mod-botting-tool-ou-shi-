@@ -1,0 +1,30 @@
+{
+  "geode": "6.0.0",
+  "gd": { "android": "2.2091" },
+  "version": "v1.0.0",
+  "id": "sawe.movinggaptool",
+  "name": "Moving Gap Tool",
+  "developer": "Sawe",
+  "description": "Auto-aligns the wave with the center of the gap. (I hope so), skidded with claude btw 😭",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enabled",
+      "default": false
+    },
+    "lookahead": {
+      "type": "float",
+      "name": "Lookahead (units)",
+      "default": 120,
+      "min": 30,
+      "max": 600
+    },
+    "deadzone": {
+      "type": "float",
+      "name": "Deadzone (units)",
+      "default": 4,
+      "min": 0,
+      "max": 30
+    }
+  }
+}
